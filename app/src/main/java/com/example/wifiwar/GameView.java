@@ -256,7 +256,7 @@ public class GameView extends SurfaceView implements SurfaceHolder.Callback, Run
             Canvas c = null;
             try {
                 c = getHolder().lockCanvas();
-                if (c != null) draw(c);
+                if (c != null) drawGame(c);
             } catch (Exception ignored) {
             } finally {
                 if (c != null) {
@@ -454,7 +454,7 @@ public class GameView extends SurfaceView implements SurfaceHolder.Callback, Run
     }
 
     // ---------- drawing ----------
-    private void draw(Canvas c) {
+    private void drawGame(Canvas c) {
         int w = getWidth(), h = getHeight();
         c.drawColor(0xFF16241A);
         synchronized (lock) {
